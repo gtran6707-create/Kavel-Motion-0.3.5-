@@ -1,0 +1,29 @@
+{
+  "version": "0.3.5",
+  "brand": "Kavel Motion",
+  "total_effects": 108,
+  "capcut_categories": 6,
+  "alight_motion_categories": 11,
+  "export_resolutions": [
+    "360p",
+    "480p",
+    "720p",
+    "1080p",
+    "1440p",
+    "4K"
+  ],
+  "export_fps_range": [
+    5,
+    12,
+    15,
+    24,
+    30,
+    60
+  ],
+  "export_formats": [
+    "MP4",
+    "PNG",
+    "GIF",
+    "AUDIO"
+  ]
+}

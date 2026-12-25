@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Kavel Motion</string>
+    <string name="welcome_title">Welcome to Kavel Motion</string>
+    <string name="version_label">Phiên bản 0.3.5</string>
+    <string name="create_project">Tạo Dự Án</string>
+    <string name="project_list_title">Danh Sách Dự Án</string>
+    <string name="empty_projects">Hiện Tại bạn chưa có dự án nào</string>
+    <string name="settings_title">Cài đặt</string>
+    <string name="action_copy">Coppy Dự Án</string>
+    <string name="action_delete">Xoá Dự Án</string>
+    <string name="action_export">Xuất Dự Án</string>
+    <string name="action_rename">Đổi tên dự án</string>
+    <string name="blank_canvas_hint">Khung dựng trống — Chọn Media / Lớp phủ / Âm thanh để thêm vào dự án</string>
+    <string name="nav_open">Mở menu</string>
+    <string name="nav_close">Đóng menu</string>
+</resources>
